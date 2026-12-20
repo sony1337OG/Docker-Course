@@ -1,0 +1,1 @@
+docker run -d --mount type=bind,source=Z:/Git/reps/Docker-Course/1_09/service.log,target=/usr/src/app/text.log devopsdockeruh/simple-web-service:latest
